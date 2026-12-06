@@ -1,8 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_2/screens/stopwatch_screen.dart';
 import 'package:get/get.dart';
+import 'package:get_storage/get_storage.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await GetStorage.init();
   runApp(MyApp());
 }
 
@@ -29,6 +32,7 @@ class MyApp extends StatelessWidget {
                 style: TextStyle(
                   color: const Color.fromARGB(255, 0, 0, 0),
                   fontWeight: FontWeight.bold,
+                  fontSize: 20
                 ),
               ),
             ),
@@ -40,25 +44,3 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
